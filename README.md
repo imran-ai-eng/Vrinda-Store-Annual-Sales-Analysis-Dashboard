@@ -3,8 +3,10 @@
 An interactive Excel dashboard to analyze Vrinda Store's annual sales performance and customer purchasing behavior.
 
 **📌 Project Overview**
-
 This project analyzes Vrinda Store's 2022 sales data using Microsoft Excel. The dashboard provides insights into sales performance, customer demographics, order status, and sales channels.
+## 📸 Dashboard Preview
+
+![Vrinda Store Dashboard]("C:\Users\imran\Desktop\Vrinda sales Dashborad.png")
 
 **🛠️ Tools Used**
 - Microsoft Excel
